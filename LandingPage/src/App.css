@@ -1,0 +1,141 @@
+/* GLOBAL SETTINGS */
+body { margin: 0; background-color: #ffffff; font-family: sans-serif; overflow-x: hidden; }
+.outer-wrap { display: flex; justify-content: center; width: 100%; }
+.main-905-frame { width: 905px; background-color: #000; position: relative; }
+
+/* --- 1. NAVBAR --- */
+.navbar-fixed { 
+  width: 100%; height: 44px; background: #F5F5F5; display: flex; 
+  justify-content: space-between; align-items: center; padding: 0 40px; 
+  position: absolute; top: 0; z-index: 1000; box-sizing: border-box;
+}
+.nav-logo { color: #000; font-weight: 800; font-size: 16px; }
+.nav-links-center { display: flex; gap: 25px; color: #000; font-size: 11px; text-transform: uppercase; font-weight: 700; }
+.btn-contact-top { background: #000; color: #fff; border: none; padding: 6px 22px; border-radius: 20px; font-weight: 800; cursor: pointer; }
+
+/* --- 2. HERO --- */
+.hero-section { 
+  height: 850px; background: url('/hero-bg.png') center/cover; 
+  display: flex; flex-direction: column; align-items: center; 
+  justify-content: space-between; padding: 130px 0 80px 0; color: #fff; position: relative; 
+}
+.side-icons-hero { position: absolute; left: 30px; top: 380px; display: flex; flex-direction: column; gap: 20px; }
+.side-icons-hero img { width: 14px; opacity: 0.7; }
+.hero-h1-samsung { font-size: 52px; font-weight: 900; margin: 0; letter-spacing: -1px; }
+.hero-specs-line { font-size: 18px; font-weight: 800; margin-top: 5px; }
+
+.hero-cta-area-v2 { text-align: center; margin-top: auto; display: flex; flex-direction: column; align-items: center; }
+.price-label-v2 { font-weight: 800; font-size: 16px; margin: 0; }
+.price-val-white { font-size: 34px; font-weight: 900; margin-left: 10px; }
+.btn-buy-now-outline { 
+  width: 123px; height: 31px; border: 1px solid #fff; background: transparent; 
+  color: #fff; border-radius: 40px; margin: 15px 0 10px 0; cursor: pointer; font-weight: 800;
+}
+
+/* Correct Tagline (Figma specs: 18px, weight 400) */
+.hero-micro-tagline-bottom { 
+  font-family: "Samsung Sharp Sans", sans-serif;
+  font-size: 18px; font-weight: 400; line-height: 1; color: #FFFFFF; text-align: center; margin: 0;
+}
+
+/* --- 4. VIDEO SECTION --- */
+.video-section-restored { 
+  width: 905px; height: 512px; background: url('/video-room-bg.png') center/cover; 
+  display: flex; justify-content: center; align-items: center; position: relative;
+}
+.play-circle-v2 { 
+  width: 70px; height: 70px; border: 2px solid #fff; border-radius: 50%; 
+  display: flex; justify-content: center; align-items: center; 
+  background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(2px); cursor: pointer; 
+}
+.play-triangle { 
+  width: 0; height: 0; border-top: 10px solid transparent; 
+  border-bottom: 10px solid transparent; border-left: 15px solid #fff; margin-left: 5px;
+}
+
+/* TITLES & BOLD WHITE TEXT */
+.title-30 { font-size: 30px; font-weight: 900; margin-bottom: 10px; color: #fff; }
+.features-area { padding: 80px 0; text-align: center; background: #000; }
+.features-grid { display: flex; justify-content: center; gap: 8px; }
+.f-item { width: 205px; height: 206px; border: 0.5px solid #fff; border-radius: 4px; position: relative; overflow: hidden; }
+.f-item-overlay h6 { font-size: 12px; margin: 0; color: #fff; text-transform: uppercase; font-weight: 900; }
+.f-item-overlay p { font-size: 8px; color: #fff; text-transform: uppercase; margin-top: 4px; font-weight: 700; }
+
+.tech-slide { padding: 60px 0; text-align: center; color: #fff; background: #000; }
+.p-desc { font-size: 11px; margin: 10px auto 40px auto; width: 600px; line-height: 1.6; font-weight: 700; }
+.tech-border-img { width: 654px; height: 403px; margin: 0 auto; border: 3px solid transparent; border-radius: 4px; overflow: hidden; background: linear-gradient(#000, #000) padding-box, linear-gradient(to bottom, #000, #999, #000) border-box; }
+
+.hdr-container { width: 812px; height: 382px; margin: 0 auto; position: relative; border-radius: 4px; overflow: hidden; }
+.hdr-base { width: 100%; height: 100%; object-fit: cover; }
+.hdr-blur-right { position: absolute; top: 0; right: 0; width: 50%; height: 100%; backdrop-filter: blur(8px); background: rgba(0,0,0,0.3); }
+.hdr-slider-circle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 21px; height: 21px; border: 2px solid #fff; border-radius: 50%; background: rgba(255,255,255,0.4); }
+
+.split-bg-slide { width: 100%; height: 450px; background-size: cover; background-position: center; display: flex; align-items: center; padding: 0 80px; }
+.split-content h2 { font-size: 52px; margin: 0; font-weight: 900; color: #fff; }
+.split-content p { font-size: 14px; margin: 20px 0 35px 0; font-weight: 700; color: #fff; }
+.brochure-white-btn { height: 46px; background: #fff; border: none; color: #000; border-radius: 4px; padding: 0 20px; display: flex; align-items: center; gap: 12px; cursor: pointer; font-weight: 900; }
+
+/* INDUSTRY WHITE SECTION */
+.white-staggered-wrap { background: #ffffff; padding: 80px 65px; display: flex; flex-direction: column; gap: 60px; width: 100%; box-sizing: border-box; }
+.ind-row { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+.ind-row.rev { flex-direction: row-reverse; }
+.ind-img-box { width: 361px; height: 233px; border-radius: 4px; overflow: hidden; }
+.ind-img-box img { width: 100%; height: 100%; object-fit: cover; }
+.ind-text-box { width: 380px; text-align: left; }
+.ind-text-box h3 { font-size: 30px; font-weight: 800; color: #373F51; margin: 0; }
+.ind-text-box p { font-size: 11px; color: #373F51; margin: 15px 0 30px 0; line-height: 1.6; font-weight: 600; }
+.brochure-dark-btn { width: 182px; height: 46px; background: transparent; border: 1px solid #373F51; color: #373F51; border-radius: 4px; padding-left: 15px; display: flex; align-items: center; gap: 12px; cursor: pointer; }
+.brochure-dark-btn span { font-weight: 800; font-size: 13px; }
+
+/* SHOP SECTION */
+.shop-section-white { background: #ffffff; text-align: center; padding: 80px 40px; }
+.dark-text { color: #373F51 !important; }
+.shop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 60px 20px; margin-top: 40px; }
+.shop-item { display: flex; flex-direction: column; align-items: center; }
+.shop-img-holder { width: 199px; height: 126px; margin-bottom: 15px; }
+.shop-img-holder img { width: 100%; height: 100%; object-fit: contain; }
+.shop-name { font-size: 11px; font-weight: 800; color: #373F51; margin-bottom: 15px; line-height: 1.4; width: 170px; }
+.shop-buy-btn { width: 84px; height: 22px; background: transparent; border: 0.5px solid #373F51; color: #373F51; font-size: 11px; font-weight: 800; border-radius: 2px; cursor: pointer; }
+
+/* EXPLORE SECTION */
+.explore-options-section { background: #ffffff; padding: 60px 40px; text-align: center; border-top: 1px solid #eee; }
+.explore-main-header { color: #373F51; font-size: 30px; font-weight: 800; margin-bottom: 50px; }
+.explore-grid { display: flex; justify-content: space-between; align-items: flex-start; width: 100%; margin-bottom: 40px; }
+.explore-col { display: flex; flex-direction: column; align-items: center; flex: 1; }
+.explore-img-box-left { width: 493px; height: 322px; margin-bottom: 30px; }
+.explore-img-box-right { width: 381px; height: 247px; margin-top: 38px; margin-bottom: 30px; }
+.btn-get-quote { width: 84px; height: 22px; background: transparent; border: 0.5px solid #373F51; border-radius: 4px; color: #373F51; font-size: 11px; font-weight: 800; cursor: pointer; }
+
+/* RESALE SECTION */
+.slide-section-black { width: 905px; height: 512px; background-color: #000; display: flex; flex-direction: column; align-items: center; padding: 40px 0; box-sizing: border-box; position: relative; }
+.resale-bg { background: linear-gradient(to bottom, #000000, #272727); }
+.resale-main-title { font-size: 30px; font-weight: 900; color: #fff; margin-bottom: 30px; }
+.resale-image-group { display: flex; justify-content: center; align-items: center; margin-bottom: 40px; }
+.resale-image-group img { width: 230px; height: auto; margin: 0 -15px; }
+.benefits-header { font-size: 21px; font-weight: 900; color: #fff; margin-bottom: 15px; }
+.benefit-item { display: flex; align-items: center; font-size: 11px; color: #fff; font-weight: 800; }
+
+/* GREATNESS SECTION */
+.greatness-header { text-align: center; margin-bottom: 30px; }
+.greatness-title { font-size: 30px; font-weight: 900; color: #FEFEFE; margin: 0; }
+.greatness-subtitle { font-size: 11px; font-weight: 800; color: #fff; margin-top: 10px; width: 500px; line-height: 1.4; }
+.greatness-grid-box { display: flex; gap: 8px; justify-content: center; }
+.col-left { display: flex; flex-direction: column; gap: 8px; }
+.col-right { display: flex; flex-direction: column; gap: 8px; }
+.row-bottom { display: flex; gap: 9px; }
+.img-219x120 { width: 219px; height: 120px; object-fit: cover; border-radius: 2px; }
+.img-457x249 { width: 457px; height: 249px; object-fit: cover; border-radius: 2px; }
+.img-229x120 { width: 229px; height: 120px; object-fit: cover; border-radius: 2px; }
+
+/* CONTACT SECTION */
+.contact-container { display: flex; justify-content: space-between; width: 765px; margin: 0 auto; }
+.contact-title { font-size: 30px; font-weight: 900; color: #FEFEFE; margin-bottom: 20px; }
+.contact-desc { font-size: 11px; color: #FFFFFF; font-weight: 700; line-height: 1.5; margin-bottom: 40px; }
+.contact-icon-fixed { width: 20px; color:white;height: 20px; object-fit: contain; }
+.contact-form-box { width: 336px; height: 435px; background: rgba(255, 255, 255, 0.05); border: 0.5px solid #FFFFFF; border-radius: 3px; padding: 30px 25px; box-sizing: border-box; }
+.form-title { font-size: 30px; font-weight: 900; color: #FFFFFF; margin-bottom: 25px; }
+.main-form { display: flex; flex-direction: column; gap: 15px; }
+.main-form input, .main-form textarea { width: 100%; padding: 12px 15px; background: #FFFFFF; border: none; border-radius: 2px; font-size: 11px; }
+.main-form textarea { height: 160px; resize: none; }
+.form-submit-btn { width: 100%; height: 35px; background: #FFFFFF; border: none; border-radius: 4px; color: #000; font-size: 11px; font-weight: 900; cursor: pointer; }
+.footer-socials { position: absolute; bottom: 10px; right: 64px; display: flex; gap: 12px; }
